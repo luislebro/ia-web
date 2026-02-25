@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi IA Web</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #00c6ff;
+            color: black;
+            cursor: pointer;
+        }
+
+        #respuesta {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🤖 Mi Inteligencia Artificial</h1>
+    <p>Escribe algo y te responderé:</p>
+
+    <input type="text" id="pregunta" placeholder="Escribe aquí...">
+    <button onclick="responder()">Enviar</button>
+
+    <div id="respuesta"></div>
+
+    <script>
+        function responder() {
+            let texto = document.getElementById("pregunta").value.toLowerCase();
+            let respuesta = "";
+
+            if (texto.includes("hola")) {
+                respuesta = "¡Hola! 👋 ¿Cómo estás?";
+            } 
+            else if (texto.includes("nombre")) {
+                respuesta = "Soy tu IA creada con JavaScript 🤖";
+            }
+            else if (texto.includes("adios")) {
+                respuesta = "¡Hasta luego! 👋";
+            }
+            else {
+                respuesta = "Interesante... cuéntame más 😄";
+            }
+
+            document.getElementById("respuesta").innerHTML = respuesta;
+        }
+    </script>
+
+</body>
+</html>
